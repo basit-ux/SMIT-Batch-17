@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>document</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay loop muted playsinline id="bg-video">
+    <source src="./153079-804706258_small.mp4" type="video/mp4">
+</video>
+
+
+<div class="box">
+
+    
+    <form id="form-signin" class="form-card">
+        <h2>Login</h2>
+
+        <label>Email</label>
+        <input type="email" id="si-email" required placeholder="Enter Email">
+
+        <label>Password</label>
+        <input type="password" id="si-pass" required placeholder="Enter Password">
+
+        <button type="submit">Login</button>
+        <button type="button" class="switch-btn" id="go-signup">Create Account</button>
+    </form>
+
+    <form id="form-signup" class="form-card hidden-form">
+        <h2>Register</h2>
+
+        <label>Email</label>
+        <input type="email" id="su-email" required placeholder="Create Email">
+
+        <label>Password</label>
+        <input type="password" id="su-pass" required placeholder="Create Password">
+
+        <button type="submit">Register</button>
+        <button type="button" class="switch-btn" id="go-signin">Already have account?</button>
+    </form>
+
+</div>
+
+
+<script src="app.js"></script>
+
+
+</body>
+</html>
+
